@@ -1,0 +1,20 @@
+@"
+.venv/
+__pycache__/
+*.pyc
+
+output/
+output_0100_single/
+output_0200_single/
+output_0300_single/
+output_0400_single/
+output_0500_single/
+output_0600_single/
+output_0700_single/
+output_0800_single/
+output_0900_single/
+output_1000_single/
+output_2000_single/
+output_2500_single/
+output_5000/
+"@ | Out-File -Encoding utf8 .gitignore
